@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Z1esco · Ahmad Zulhilmi</title>
+  <meta name="description" content="Cybersecurity student and penetration testing intern. Projects in security tooling, mobile apps and AI workflows.">
+  <style>
+    :root {
+      --bg: #0b0d12; --panel: #131722; --line: #232a3a; --text: #e7eaf1;
+      --muted: #9aa3b5; --accent: #7cc4ff; --accent-2: #9cf0c6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { max-width: 880px; margin: 0 auto; padding: 72px 24px 48px; }
+    header p.tag { color: var(--accent-2); font: 600 13px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 16px; }
+    h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 0 0 16px; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 0 24px; }
+    .links a { display: inline-block; margin: 0 12px 8px 0; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); text-decoration: none; }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    h2 { font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin: 56px 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card h3 a { color: var(--text); text-decoration: none; }
+    .card h3 a:hover { color: var(--accent); }
+    .card p { color: var(--muted); margin: 0 0 14px; flex: 1; }
+    .stack { font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--accent-2); }
+    ul.focus { padding-left: 18px; color: var(--muted); margin: 0; }
+    ul.focus li { margin-bottom: 6px; }
+    footer { color: var(--muted); font-size: 13px; margin-top: 64px; border-top: 1px solid var(--line); padding-top: 20px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="tag">Z1esco</p>
+      <h1>Ahmad Zulhilmi</h1>
+      <p class="lead">Cybersecurity student at Universiti Kuala Lumpur and penetration testing intern. I build security tooling, mobile apps and AI-assisted workflows, and I document what I learn along the way.</p>
+      <nav class="links">
+        <a href="https://github.com/Z1esco">GitHub</a>
+        <a href="https://github.com/Z1esco/Intern-LogBook">Internship logbook</a>
+        <a href="https://s-penza.app">Spenza</a>
+      </nav>
+    </header>
+
+    <h2>Focus</h2>
+    <ul class="focus">
+      <li>Web application, API and infrastructure penetration testing, and retesting findings for reports</li>
+      <li>Building safety-first security tools that keep a human in control</li>
+      <li>Shipping mobile and web products end to end, from design to signed release</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <section class="grid">
+      <article class="card">
+        <h3><a href="https://s-penza.app">Spenza</a></h3>
+        <p>A Malaysia-first personal finance app for tracking spending, budgets and habits in MYR. Released as a signed Android APK.</p>
+        <span class="stack">Flutter · Supabase · Next.js</span>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Z1esco/4rmory">4rmory</a></h3>
+        <p>A curated catalogue and CLI for AI agent skills that scans each skill for risky behaviour before it is installed.</p>
+        <span class="stack">Bash · CLI</span>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Z1esco/Event-Hall-Booking-App">Halla</a></h3>
+        <p>Final-year project: an event hall booking app with host verification, encrypted personal data and server-enforced access rules.</p>
+        <span class="stack">Flutter · Firebase</span>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Z1esco/Mar26_SSES">Secured Smart DC Energy Meter</a></h3>
+        <p>An ESP32 energy meter that sends telemetry over MQTT with TLS, with a STRIDE threat analysis of the design.</p>
+        <span class="stack">ESP32 · Arduino C++ · MQTT</span>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Z1esco/Inb0x-Labs">Inb0x-Labs</a></h3>
+        <p>An AI inbox that summarises email, pulls out tasks and helps prioritise what matters.</p>
+        <span class="stack">Next.js · Supabase · OpenAI</span>
+      </article>
+      <article class="card">
+        <h3><a href="https://github.com/Z1esco/Intern-LogBook">Intern LogBook</a></h3>
+        <p>A day-by-day record of my cybersecurity internship, written with client details left out.</p>
+        <span class="stack">Markdown</span>
+      </article>
+    </section>
+
+    <footer>
+      © 2026 Ahmad Zulhilmi · <a href="https://github.com/Z1esco">github.com/Z1esco</a>
+    </footer>
+  </main>
+</body>
+</html>
